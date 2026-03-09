@@ -1,0 +1,56 @@
+Miles Buhr 
+
+Convex Hull Greatest Objects - Bedienungsanleitung
+
+Programmstart
+Nachdem das Programm gestartet wurde, erscheint eine Leere Zeichenfläche. Punkte können entweder manuell per Linksklick 
+auf die Zeichenfläche gesetzt werden, oder es wird ein PointFile geöffnet (s.u.). 
+
+
+Anzeige und Optionen
+Nachdem eine Datei geöffnet wurde, bzw. manuell Punkte auf der Zeichenfläche hinzugefügt worden sind, wird standardmäßig 
+die konvexe Hülle und der Durchmesser bzw. das größte Viereck angezeigt. In der Toolbar können über die CheckBoxes
+die Anzeige von Hülle, Durchmesser und Viereck einzeln deaktiviert und aktiviert werden.
+
+Legende:
+konvexe Hülle -> Rote Punkte und rote Kanten
+Durchmesser -> Schwarz
+größtes Viereck -> Blaue Punkte und blaue Kanten
+
+
+Punkte verschieben/löschen
+Um einen Punkt auf der Zeichenfläche zu verschieben, muss SHIFT gedrückt gehalten werden und dann kann
+ein Punkt mit der linken Maustaste ausgewählt und mit gedrückter linker Maustaste auf der Zeichenfläche
+verschoben werden. 
+Um einen Punkt zu löschen genügt ein Rechtsklick in der Nähe des entsprechenden Punktes.
+
+
+UNDO/REDO
+Mit dem Linkspfeil-Button in der ToolBar lassen sich Nutzereingaben rückgängig machen (UNDO). Eine UNDO-Operation lässt sich
+entsprechend mit dem Rechtspfeil-Button in der ToolBar rückgängig machen.
+
+
+PointFile öffnen
+Um eine Datei (.points) zu öffnen kann entweder über den Menüpunkt "Datei -> Öffnen" ein Dateiauswahldialog gestartet werden, 
+oder aber es wird der zweite Button von Links in der Toolbar mit einem Linksklick geklickt. Dies öffnet ebenfalls einen 
+Dateiauswahldialog. Standardmäßig lassen sich nur PointFiles mit der Dateiendung .points öffnen.
+
+
+PointFile speichern
+Um eine Punktmenge zu Speichern kann entweder der Menüpunkt "Datei -> Speichern unter...", oder der Button ganz rechts in 
+der ToolBar (Diskettensymbol mit Stift) per Mausklick ausgewählt werden. Es öffnet sich ein Dateidialog, in dem Ort und 
+Dateiname der zu speichernden Datei festgelegt wird. Ist bereits eine existierende PointFile Datei geöffnet, so können 
+Änderungen entweder durch Auswahl des Menüpunktes "Datei -> Speichern" oder über den Button mit Diskettensymbol (2 v. Rechts)
+gespeichert werden.
+
+
+Zufällige Eingaben
+Über den Menüeintrag "Eingabe" lassen sich zufällige Eingaben von Punkten erzeugen und die dazugehörige Konvexe Hülle anzeigen
+lassen. Es stehen die Optionen 10, 50, 100, 500 oder 1000 zufällig generierte Punkte der aktuellen Punktmenge hinzuzufügen, 
+zur Verfügung.
+
+
+Punktmenge löschen/Reset
+Die Aktuelle Punktmenge lässt sich entweder über den Menüeintrag "Datei -> Neu", oder über einen Klick auf den ersten Button 
+in der ToolBar löschen. Sollte die Punktmenge aus einer geöffneten Datei stammen, so wird die entsprechende Datei durch den 
+Reset der Zeichenfläche nicht verändert. 
